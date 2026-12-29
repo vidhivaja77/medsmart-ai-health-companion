@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/medsmart-favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>medsmart</title>
+    <script>
+      try {
+        const session = JSON.parse(localStorage.getItem('medsmart_demo_session_v1') || 'null')
+        const email = String(session?.email || '').trim().toLowerCase()
+        const key = `medsmart_user_preferences_v1:${encodeURIComponent(email)}`
+        const preferences = JSON.parse(localStorage.getItem(key) || '{}')
+        document.documentElement.dataset.medsmartTheme = preferences.theme === 'dark' ? 'dark' : 'light'
+        document.documentElement.lang = 'en'
+      } catch {
+        document.documentElement.dataset.medsmartTheme = 'light'
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

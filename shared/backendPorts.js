@@ -1,0 +1,2 @@
+export const DEFAULT_BACKEND_PORT = 5000
+export const FALLBACK_BACKEND_PORT = 5001

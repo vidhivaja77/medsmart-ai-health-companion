@@ -1,0 +1,37 @@
+.settings-page .workspace-content { max-width: 980px; }
+.settings-card { margin-bottom: 13px; padding: 16px 18px; border: 1px solid #e3ebf5; border-radius: 13px; background: #fff; box-shadow: 0 2px 8px rgba(36,79,129,.025); }
+.settings-card > header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.settings-icon { display: grid; flex: 0 0 38px; place-items: center; width: 38px; height: 38px; border-radius: 11px; color: #2077df; background: #eaf3ff; }
+.settings-card h2 { margin: 0; color: #1b304f; font-size: 13px; }
+.settings-card header p { margin: 4px 0 0; color: #77869b; font-size: 10px; }
+.settings-select-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; padding: 10px 2px; border-top: 1px solid #edf1f6; cursor: pointer; }
+.settings-select-row > span { display: grid; gap: 4px; }
+.settings-select-row strong { color: #304663; font-size: 11px; }
+.settings-select-row small { color: #8290a3; font-size: 10px; }
+.settings-select-row select { min-width: 118px; min-height: 34px; padding: 0 9px; border: 1px solid #dce6f1; border-radius: 8px; color: #304663; background: #fbfdff; font: inherit; font-size: 10px; }
+.settings-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.settings-actions p { color: #8794a6; font-size: 10px; }
+.settings-actions p.error { color: #ad4148; }
+.settings-actions .workspace-primary-button { margin-left: 0; }
+.settings-actions .workspace-primary-button:disabled { opacity: .6; cursor: wait; }
+.settings-security-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 12px 2px; border-top: 1px solid #edf1f6; }
+.settings-security-row > span { display: grid; gap: 4px; }
+.settings-security-row strong, .settings-about-details dt { color: #304663; font-size: 11px; }
+.settings-security-row small, .settings-security-note { color: #8290a3; font-size: 10px; }
+.settings-secondary-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 34px; padding: 0 11px; border: 1px solid #d7e5f5; border-radius: 8px; color: #176fd7; background: #f5f9ff; font: inherit; font-size: 10px; font-weight: 650; cursor: pointer; }
+.settings-password-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding-top: 12px; border-top: 1px solid #edf1f6; }
+.settings-password-form label { display: grid; gap: 5px; color: #304663; font-size: 10px; font-weight: 650; }
+.settings-password-form input { width: 100%; min-height: 35px; padding: 0 9px; border: 1px solid #dce6f1; border-radius: 8px; color: #304663; background: #fbfdff; font: inherit; font-weight: 400; }
+.settings-password-form > p { grid-column: 1 / -1; margin: 0; color: #247354; font-size: 10px; }
+.settings-password-form > p.error { color: #ad4148; }
+.settings-password-form .workspace-primary-button { grid-column: 1 / -1; justify-self: start; margin-left: 0; }
+.settings-security-note { margin: 8px 0 0; line-height: 1.5; }
+.settings-about-details { display: grid; gap: 0; margin: 0; }
+.settings-about-details > div { display: grid; grid-template-columns: minmax(72px, .25fr) 1fr; gap: 14px; padding: 9px 2px; border-top: 1px solid #edf1f6; }
+.settings-about-details dt, .settings-about-details dd { margin: 0; }
+.settings-about-details dd { color: #61738d; font-size: 10px; line-height: 1.5; }
+.settings-disclaimer { margin: 10px 0; padding: 10px 11px; border: 1px solid #e3ebf5; border-radius: 8px; color: #60728d; background: #f8fbff; font-size: 10px; line-height: 1.5; }
+.settings-help-link { display: inline-flex; color: #176fd7; font-size: 10px; font-weight: 700; text-decoration: none; }
+.settings-help-link:hover { text-decoration: underline; }
+@media (max-width: 520px) { .settings-card { padding: 13px; } .settings-actions { align-items: flex-start; flex-direction: column; } .settings-actions p { margin: 0; } }
+@media (max-width: 680px) { .settings-password-form { grid-template-columns: 1fr; } .settings-password-form > p, .settings-password-form .workspace-primary-button { grid-column: 1; } }

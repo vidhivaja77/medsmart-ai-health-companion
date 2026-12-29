@@ -1,0 +1,58 @@
+.signup-page {
+  grid-template-columns: minmax(0, 42%) minmax(0, 58%);
+}
+
+.signup-panel { padding-block: 22px; }
+.signup-panel-inner { width: min(100%, 438px); }
+.signup-panel .login-panel-brand { margin-bottom: 14px; }
+.signup-panel h1 { font-size: clamp(25px, 2.4vw, 32px); }
+.signup-panel .login-subtitle { margin: 5px 0 18px; font-size: 14px; }
+.signup-form { gap: 9px; }
+.signup-form .input-wrap { min-height: 49px; border-radius: 10px; }
+.signup-form .field-error { margin: -6px 2px 0; }
+.signup-form .login-submit { min-height: 48px; margin-top: 1px; }
+.signup-panel .signup-prompt { margin-top: 16px; }
+.signup-panel .login-subtitle { margin-bottom: 8px; }
+.signup-panel .signup-demo-notice { margin: 0 0 11px; padding: 6px 9px; font-size: 9px; }
+.signup-form .input-wrap[data-invalid="true"] { border-color: #dc6570; }
+
+@media (max-height: 760px) and (min-width: 641px) {
+  .signup-panel { padding-block: 14px; }
+  .signup-panel .login-panel-brand { margin-bottom: 8px; }
+  .signup-panel .login-subtitle { margin-bottom: 12px; }
+  .signup-form { gap: 7px; }
+  .signup-form .input-wrap { min-height: 45px; }
+  .signup-form .login-submit { min-height: 44px; }
+  .signup-panel .signup-prompt { margin-top: 11px; }
+}
+
+@media (max-width: 640px) {
+  .signup-page { grid-template-columns: 1fr; }
+  .signup-page .branding-panel { padding-top: 13px; padding-bottom: 10px; }
+  .signup-page .brand-art { height: 116px; width: 185px; margin-bottom: 1px; }
+  .signup-page .big-medical-mark { width: 68px; height: 68px; left: calc(50% - 34px); }
+  .signup-page .big-medical-mark svg { width: 42px; height: 42px; }
+  .signup-page .leaf-left { width: 39px; height: 39px; }
+  .signup-page .leaf-middle { width: 36px; height: 36px; }
+  .signup-page .leaf-right { width: 42px; height: 42px; }
+  .signup-page .branding-copy h2 { font-size: 18px; }
+  .signup-page .branding-copy p { margin-top: 4px; font-size: 11px; }
+  .signup-panel { padding: 18px 23px 24px; }
+  .signup-panel-inner { width: min(100%, 430px); }
+  .signup-panel .login-panel-brand { margin-bottom: 9px; font-size: 19px; }
+  .signup-panel .login-panel-brand .login-brand-mark { width: 30px; height: 30px; }
+  .signup-panel h1 { font-size: 24px; }
+  .signup-panel .login-subtitle { margin: 4px 0 12px; font-size: 12px; }
+  .signup-panel .signup-demo-notice { margin: -5px 0 9px; font-size: 8px; }
+  .signup-form { gap: 7px; }
+  .signup-form .input-wrap { min-height: 43px; padding-inline: 12px; }
+  .signup-form .input-wrap input { font-size: 13px; }
+  .signup-form .input-wrap > svg { width: 17px; height: 17px; }
+  .signup-form .login-submit { min-height: 43px; }
+  .signup-panel .signup-prompt { margin-top: 12px; font-size: 12px; }
+  .signup-panel .login-message { margin-top: 10px; padding: 8px; }
+}
+
+@media (max-width: 360px) {
+  .signup-panel { padding-inline: 17px; }
+}

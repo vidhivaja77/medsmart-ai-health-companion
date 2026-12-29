@@ -1,0 +1,42 @@
+.how-page { min-height: 100vh; color: #10204b; background: radial-gradient(ellipse at 48% 40%,rgba(230,241,255,.76),transparent 53%),linear-gradient(145deg,#fbfdff,#f4f7ff 58%,#fff); }
+.how-content { width: min(100%,1560px); margin: 0 auto; padding: 29px clamp(22px,4vw,64px) 18px; }
+.how-hero { max-width: 720px; margin: 0 auto 24px; text-align: center; }
+.how-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1px solid #dfe4ff; border-radius: 999px; color: #1767e8; background: linear-gradient(100deg,#eef2ff,#e5edff); font-size: 13px; font-weight: 700; }
+.how-eyebrow svg { color: #f5a944; }
+.how-hero h1 { margin: 17px 0 9px; color: #101d48; font-size: clamp(38px,4.1vw,56px); font-weight: 820; letter-spacing: -2px; line-height: 1.1; }
+.how-hero h1 span, .how-cta h2 span { color: #176cf4; }
+.how-hero > p { max-width: 640px; margin: 0 auto; color: #5b6e94; font-size: 17px; line-height: 1.55; }
+.how-steps { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 26px; margin-top: 22px; }
+.how-step-card { position: relative; min-width: 0; min-height: 366px; padding: 19px 25px 22px; border: 1px solid transparent; border-radius: 25px; box-shadow: 0 4px 14px rgba(49,81,144,.025); transition: transform .2s ease,box-shadow .2s ease; }
+.how-step-card:hover { transform: translateY(-3px); box-shadow: 0 12px 25px rgba(49,81,144,.09); }
+.how-step-card.blue { border-color: #d7e7ff; background: linear-gradient(145deg,#eff6ff,#eef4ff); }
+.how-step-card.mint { border-color: #d9f2ee; background: linear-gradient(145deg,#effcf9,#edf9f6); }
+.how-step-card.gold { border-color: #f8ebd3; background: linear-gradient(145deg,#fffaf0,#fff9f0); }
+.how-step-card.lavender { border-color: #e3dcff; background: linear-gradient(145deg,#f7f5ff,#f3f1ff); }
+.how-step-number { position: absolute; z-index: 2; top: 19px; left: 23px; display: grid; place-items: center; width: 39px; height: 39px; border-radius: 50%; color: #fff; background: linear-gradient(145deg,#69a8ff,#4386f5); box-shadow: 0 4px 10px rgba(60,126,235,.2); font-size: 18px; font-weight: 750; }
+.how-step-card.mint .how-step-number { background: linear-gradient(145deg,#43d5ba,#1bbda6); }
+.how-step-card.gold .how-step-number { background: linear-gradient(145deg,#ffc04c,#ff9f27); }
+.how-step-card.lavender .how-step-number { background: linear-gradient(145deg,#a996ff,#8978f3); }
+.how-step-art { display: grid; flex: 0 0 183px; place-items: center; height: 183px; margin: 0 -5px 3px; }
+.how-step-art img { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; object-position: center; }
+.how-step-card.blue .how-step-art img, .how-step-card.lavender .how-step-art img { width: 90%; height: 90%; }
+.how-step-copy { min-width: 0; }
+.how-step-card.blue .how-step-copy { transform: translateY(14px); }
+.how-step-card.lavender .how-step-copy { transform: translateY(14px); }
+.how-step-copy h2 { margin: 0 0 7px; color: #10204b; font-size: clamp(16px,1.35vw,20px); font-weight: 790; letter-spacing: -.45px; }
+.how-step-copy p { max-width: 300px; margin: 0; color: #5b6d90; font-size: 14px; line-height: 1.5; }
+.how-connector { position: absolute; z-index: 2; top: 36%; right: -31px; display: grid; place-items: center; width: 36px; height: 30px; color: #6d9fff; }
+.how-connector::before { position: absolute; z-index: -1; top: 50%; right: 18px; left: -19px; height: 1px; border-top: 2px dashed #91b4ff; content: ''; }
+.how-cta { position: relative; display: flex; min-height: 276px; align-items: center; justify-content: center; overflow: hidden; margin-top: 21px; padding: 28px 250px; border: 1px solid #dfe5ff; border-radius: 24px; background: radial-gradient(ellipse at 53% 50%,rgba(255,255,255,.96),transparent 47%),linear-gradient(105deg,#e8ebff,#f0f3ff 58%,#e8edff); text-align: center; }
+.how-cta::before, .how-cta::after { position: absolute; bottom: -88px; width: 260px; height: 260px; border-radius: 50%; background: rgba(173,194,255,.26); content: ''; }
+.how-cta::before { left: -142px; }.how-cta::after { right: -165px; }
+.how-cta-doctor { position: absolute; z-index: 1; bottom: -38%; left: 2%; width: 285px; height: 143%; object-fit: contain; object-position: center bottom; }
+.how-cta-copy { position: relative; z-index: 2; max-width: 590px; }
+.how-cta h2 { margin: 0; color: #10204b; font-size: clamp(25px,2.4vw,35px); font-weight: 810; letter-spacing: -1px; }
+.how-cta-copy > p { margin: 10px 0 20px; color: #5b6d91; font-size: 16px; line-height: 1.5; }
+.how-cta-copy > a { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-width: 200px; min-height: 54px; border-radius: 16px; color: white; background: linear-gradient(110deg,#2576ff,#1767ef); box-shadow: 0 7px 17px rgba(35,102,236,.2); font-size: 16px; font-weight: 720; text-decoration: none; transition: transform .18s,box-shadow .18s; }
+.how-cta-copy > a:hover { transform: translateY(-2px); box-shadow: 0 10px 21px rgba(35,102,236,.25); }
+.how-demo-note { margin: 12px 0 0; color: #7d8aa4; font-size: 10px; text-align: center; }
+@media (max-width: 1050px) { .how-content { padding-inline: 24px; }.how-steps { gap: 15px; }.how-step-card { min-height: 350px; padding-inline: 17px; }.how-step-copy h2 { font-size: 16px; }.how-step-copy p { font-size: 12px; }.how-connector { right: -25px; }.how-cta { padding-inline: 200px; }.how-cta-doctor { left: -4%; width: 260px; } }
+@media (max-width: 760px) { .how-content { padding: 26px 20px 18px; }.how-hero { margin-bottom: 19px; }.how-hero h1 { font-size: 40px; }.how-hero > p { font-size: 15px; }.how-steps { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }.how-step-card { min-height: 326px; padding: 16px 17px 18px; border-radius: 19px; }.how-step-art { flex-basis: 170px; height: 170px; }.how-step-number { top: 15px; left: 15px; width: 34px; height: 34px; font-size: 16px; }.how-step-copy h2 { font-size: 16px; }.how-step-copy p { font-size: 12px; }.how-connector { display: none; }.how-cta { min-height: 230px; padding: 26px 30px 26px 190px; }.how-cta-doctor { left: -30px; bottom: -35%; width: 220px; }.how-cta h2 { font-size: 25px; }.how-cta-copy > p { font-size: 13px; }.how-cta-copy > a { min-height: 47px; min-width: 165px; font-size: 14px; } }
+@media (max-width: 480px) { .how-content { padding: 22px 13px 16px; }.how-eyebrow { padding: 8px 12px; font-size: 11px; }.how-hero h1 { margin-top: 13px; font-size: 33px; letter-spacing: -1.2px; }.how-hero > p { font-size: 13px; }.how-steps { gap: 10px; }.how-step-card { min-height: 285px; padding: 13px 12px 15px; border-radius: 16px; }.how-step-art { flex-basis: 140px; height: 140px; margin-bottom: 4px; }.how-step-number { top: 12px; left: 11px; width: 30px; height: 30px; font-size: 14px; }.how-step-copy h2 { font-size: 13px; letter-spacing: -.25px; }.how-step-copy p { font-size: 11px; line-height: 1.42; }.how-cta { min-height: 220px; justify-content: flex-end; padding: 24px 13px 24px 110px; border-radius: 18px; }.how-cta-doctor { left: -44px; bottom: -22%; width: 170px; height: 120%; }.how-cta h2 { font-size: 19px; letter-spacing: -.5px; }.how-cta-copy > p { margin: 8px 0 13px; font-size: 11px; }.how-cta-copy > a { min-height: 40px; min-width: 140px; border-radius: 12px; font-size: 12px; }.how-demo-note { font-size: 9px; } }

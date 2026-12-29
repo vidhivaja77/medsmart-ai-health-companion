@@ -54,8 +54,13 @@ The application combines secure authentication, an interactive dashboard, prescr
 - Maintain personal medical records.
 - Store and access medical history.
 - Organized health information management.
+  
+### 📥 7. PDF Report Export
+- Generate and download medical history reports in PDF format.
+- Export organized health-related information as downloadable reports.
+- Easy access to saved medical records.
 
-### ⚙️ 7. Profile & Settings
+### ⚙️ 8. Profile & Settings
 - User profile management.
 - Personalized preferences.
 - Account settings.
